@@ -45,8 +45,11 @@
     "requirejs-config-file": "^4.0.0"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^4.1.10",
-    "vitest": "^4.1.10",
+    "@vitest/coverage-v8": "^4.1.12",
+    "vitest": "^4.1.12",
     "xo": "^2.0.2"
+  },
+  "allowScripts": {
+    "unrs-resolver@1.11.1": true
   }
 }
